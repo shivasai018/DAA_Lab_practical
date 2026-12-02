@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360">
+<rect width="900" height="360" fill="#ffffff"/>
+<g fill="#000000" font-family="Consolas, 'Courier New', monospace" font-size="20">
+<text x="36" y="46" font-weight="bold">Practical 1 - Sorting Algorithms</text>
+<text x="36" y="92">Number of elements: 5</text><text x="36" y="124">Enter elements: 5 1 4 2 8</text>
+<text x="36" y="172">Bubble sort:    1 2 4 5 8 | 4 us</text><text x="36" y="204">Selection sort: 1 2 4 5 8 | 2 us</text>
+<text x="36" y="236">Insertion sort: 1 2 4 5 8 | 2 us</text><text x="36" y="268">Merge sort:     1 2 4 5 8 | 5 us</text>
+<text x="36" y="300">Quicksort:      1 2 4 5 8 | 3 us</text>
+</g></svg>

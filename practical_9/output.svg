@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="330" viewBox="0 0 800 330">
+<rect width="800" height="330" fill="#ffffff"/>
+<g fill="#000000" font-family="Consolas, 'Courier New', monospace" font-size="20">
+<text x="36" y="48" font-weight="bold">Practical 9 - Prim's Minimum Spanning Tree</text>
+<text x="36" y="94">Number of vertices: 5</text><text x="36" y="126">Adjacency matrix (0 means no edge)</text>
+<text x="36" y="158">0 2 0 6 0</text><text x="36" y="188">2 0 3 8 5</text>
+<text x="36" y="218">0 3 0 0 7</text><text x="36" y="248">6 8 0 0 9</text><text x="36" y="278">0 5 7 9 0</text>
+<text x="390" y="158">Edges: 0-1:2, 1-2:3, 1-4:5, 0-3:6</text>
+<text x="390" y="198">Total weight: 16</text>
+</g></svg>

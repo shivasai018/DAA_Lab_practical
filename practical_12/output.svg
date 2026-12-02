@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="370" viewBox="0 0 900 370">
+<rect width="900" height="370" fill="#ffffff"/>
+<g fill="#000000" font-family="Consolas, 'Courier New', monospace" font-size="20">
+<text x="36" y="48" font-weight="bold">Practical 12 - Travelling Salesman Problem</text>
+<text x="36" y="94">Enter number of cities (1-10): 4</text>
+<text x="36" y="126">City names: A B C D</text><text x="36" y="158">Enter cost matrix:</text>
+<text x="36" y="190">0  10 15 20</text><text x="36" y="220">10 0  35 25</text>
+<text x="36" y="250">15 35 0  30</text><text x="36" y="280">20 25 30 0</text>
+<text x="36" y="326">Best route: A -&gt; B -&gt; D -&gt; C -&gt; A</text>
+<text x="36" y="356">Minimum travelling cost: 80</text>
+</g></svg>

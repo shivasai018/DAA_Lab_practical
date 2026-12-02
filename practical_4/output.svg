@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="240" viewBox="0 0 800 240">
+<rect width="800" height="240" fill="#ffffff"/>
+<g fill="#000000" font-family="Consolas, 'Courier New', monospace" font-size="21">
+<text x="36" y="52" font-weight="bold">Practical 4 - Factorial: Iterative and Recursive</text>
+<text x="36" y="112">Enter n (0-20): 5</text><text x="36" y="164">Iterative factorial: 120</text>
+<text x="36" y="198">Recursive factorial: 120</text>
+</g></svg>

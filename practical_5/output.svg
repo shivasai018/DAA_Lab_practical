@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="280" viewBox="0 0 800 280">
+<rect width="800" height="280" fill="#ffffff"/>
+<g fill="#000000" font-family="Consolas, 'Courier New', monospace" font-size="20">
+<text x="36" y="50" font-weight="bold">Practical 5 - 0/1 Knapsack (Dynamic Programming)</text>
+<text x="36" y="102">Number of items and capacity: 4 5</text>
+<text x="36" y="136">Enter each item's weight and value:</text>
+<text x="36" y="168">2 3</text><text x="36" y="198">3 4</text><text x="36" y="228">4 5</text><text x="36" y="258">5 6</text>
+<text x="420" y="168">Maximum value: 7</text><text x="420" y="202">Selected item numbers: 2 1</text>
+</g></svg>

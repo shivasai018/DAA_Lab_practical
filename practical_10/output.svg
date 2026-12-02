@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="280" viewBox="0 0 800 280">
+<rect width="800" height="280" fill="#ffffff"/>
+<g fill="#000000" font-family="Consolas, 'Courier New', monospace" font-size="20">
+<text x="36" y="48" font-weight="bold">Practical 10 - Kruskal's Minimum Spanning Tree</text>
+<text x="36" y="94">Number of vertices and edges: 4 5</text>
+<text x="36" y="126">Edges (from to weight):</text><text x="36" y="158">0 1 10</text>
+<text x="36" y="188">0 2 6</text><text x="36" y="218">0 3 5</text>
+<text x="420" y="158">Edges in MST: 2-3:4, 0-3:5, 0-1:10</text>
+<text x="420" y="198">Total weight: 19</text>
+</g></svg>

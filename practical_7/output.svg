@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="240" viewBox="0 0 800 240">
+<rect width="800" height="240" fill="#ffffff"/>
+<g fill="#000000" font-family="Consolas, 'Courier New', monospace" font-size="21">
+<text x="36" y="52" font-weight="bold">Practical 7 - Making Change (Dynamic Programming)</text>
+<text x="36" y="112">Number of denominations and amount: 3 6</text>
+<text x="36" y="146">Enter coin denominations: 1 3 4</text>
+<text x="36" y="194">Minimum number of coins: 2</text><text x="36" y="226">Coins used: 3 3</text>
+</g></svg>

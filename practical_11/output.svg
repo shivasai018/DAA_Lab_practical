@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300">
+<rect width="900" height="300" fill="#ffffff"/>
+<g fill="#000000" font-family="Consolas, 'Courier New', monospace" font-size="20">
+<text x="36" y="48" font-weight="bold">Practical 11 - Floyd-Warshall Algorithm</text>
+<text x="36" y="94">Vertices: 4; directed edges: 0-&gt;1 (5), 0-&gt;3 (10),</text>
+<text x="36" y="126">1-&gt;2 (3), 2-&gt;3 (1)</text>
+<text x="36" y="174">All-pairs shortest-distance matrix:</text>
+<text x="36" y="210">0   5   8   9</text><text x="36" y="240">INF 0   3   4</text>
+<text x="36" y="270">INF INF 0   1    /    INF INF INF 0</text>
+</g></svg>
